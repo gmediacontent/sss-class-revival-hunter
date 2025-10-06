@@ -1,2 +1,1 @@
-# SSS-class Revival Hunter
-<< Ne rêvez pas de me battre, parce que je vous ferai la peau. >> C'est par ces mots que l'Empereur des flammes, le chasseur le plus craint et le plus respecté de la Tour, met en garde tous ses rivaux potentiels. Mais cette déclaration belliqueuse ne fait qu'attiser la jalousie de Kim Confucius, un chasseur de classe F qui n'a rien et envie ceux qui ont tout. Comme en réponse à sa jalousie maladive, la Tour lui accorde une compétence de classe S+ ! Petit bémol : il lui faut mourir pour l'activer...
+# sss-class-revival-hunter
